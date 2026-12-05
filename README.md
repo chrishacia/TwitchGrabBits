@@ -71,6 +71,7 @@ WXT build output for Chrome is generated under `.output/chrome-mv3`.
 - Run unit tests: `pnpm test`
 - Run linting: `pnpm lint`
 - Run type checking: `pnpm typecheck`
+- Run everything (same as CI): `pnpm local:full` — see [docs/RUNBOOK.md](docs/RUNBOOK.md)
 
 ## Data Storage
 
